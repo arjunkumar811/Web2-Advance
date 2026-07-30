@@ -15,11 +15,16 @@
 
 
 
-# Scaling a Backend Servers
+# Scaling Backend Servers
 
-1.Vertically(Scale Up) - Instead of hiring more employees, you hire one super-fast employee.
+## 1. Vertically (Scale Up)
 
-ex: Server
+Instead of hiring more employees, you hire one super-fast employee.
+
+### Example
+
+```text
+Server
 CPU = 2 cores
 RAM = 4 GB
 
@@ -27,15 +32,20 @@ RAM = 4 GB
 
 CPU = 16 cores
 RAM = 64 GB
+```
 
+---
 
+## 2. Horizontal Scaling (Scale Out)
 
-2.Horizontal Scaling (Scale Out) - Instead of one super employee...
+Instead of one super employee...
 
 Hire more employees.
 
+### Example
 
-ex: Customers
+```text
+Customers
       │
       ▼
 +----------------------+
@@ -44,6 +54,7 @@ ex: Customers
    │      │      │
    ▼      ▼      ▼
 Emp1   Emp2   Emp3
+```
 
 
 
